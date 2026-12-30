@@ -9,6 +9,4 @@ A self-hosted, markdown-based wiki for teams or just for yourself. This project 
 5. Deploy any space or folder as a [static site](https://getkribble.com/docs/user-guide/sharing/publishing-sites), hosted by the app itself, on Cloudflare Workers or on your own server over SSH.
 6. [Word export](https://getkribble.com/docs/user-guide/sharing/word-export) with your own template, for when someone still needs a docx.
 
-![A page in Kribble](https://raw.githubusercontent.com/getkribble/kribble-web/main/docs/_assets/app.png)
-
 [Website](https://getkribble.com) · [Documentation](https://getkribble.com/docs/) · [Install it on your server](https://getkribble.com/docs/administration/installation)
